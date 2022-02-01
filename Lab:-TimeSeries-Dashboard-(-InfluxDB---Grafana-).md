@@ -1,6 +1,17 @@
+# Objetivo
+
+Criar um laboratório simplificado, com produtos OpenSource e binários provisionados via "tarbal" (não implica em instalação de software no sistema operacional).
+
+Neste laborátio, vamos utilizar o Linux SHELL para publicar dados de demonstraçao no InfluxDB utilizando o programa cUrl para postar dados via API HTTP, em seguida extrair seu conteúdo em um dashboard do próprio InfluxDB e também via Grafana.
+
+# Versões de produtos
+
+- InfluxDB 2.1.1
+- Grafana 8.3
+
 # Requisitos
 
-- Linux Ubuntu 20.04
+- Linux Ubuntu x86_64 versão 20.04
 - 1GB livre em /dev/shm
 - Acesso a internet
 - 30 minutos de tempo livre
@@ -164,6 +175,12 @@ bash start.sh
 		- "example-measurement" por "randomData"
 		- "example-field" por "rand1"
 	- Será exibido o gráfico de pontos no painel acima
+
+## PROPOSTA DE DESAFIO
+
+Criar um script shell para ler a cada 1 segundo os dados de desempenho do mongodb via mongoshell, publicar no InfluxDB e criar um Dashboard com os dados de "operations" do MongoDB. Manda-Bala!!! =)
+
+# Anexos
 
 ## Script 1
 
