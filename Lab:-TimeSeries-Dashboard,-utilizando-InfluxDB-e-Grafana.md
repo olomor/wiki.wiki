@@ -176,7 +176,7 @@ bash start.sh
 		- "example-field" por "rand1"
 	- Será exibido o gráfico de pontos no painel acima
 
-## PROPOSTA DE DESAFIO
+# Proposta de exercício aprofundado
 
 Criar um script shell para ler a cada 1 segundo os dados de desempenho do mongodb via mongoshell, publicar no InfluxDB e criar um Dashboard com os dados de "operations" do MongoDB. Manda-Bala!!! =)
 
